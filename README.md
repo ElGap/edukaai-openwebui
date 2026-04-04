@@ -1,14 +1,14 @@
-# EdukaAI OpenWebUI Plugin
+# AI Curator OpenWebUI Plugin
 
-Export conversation pairs from OpenWebUI to [EdukaAI](https://github.com/ElGap/edukaai) for LLM fine-tuning dataset management.
+Export your best conversation pairs from OpenWebUI to [AI Curator](https://github.com/ElGap/ai-curator) for LLM fine-tuning dataset management.
 
 [![Open WebUI Version](https://img.shields.io/badge/OpenWebUI-%3E%3D%200.3.0-blue)](https://github.com/open-webui/open-webui)
-[![EdukaAI](https://img.shields.io/badge/EdukaAI-compatible-green)](https://github.com/ElGap/edukaai)
+[![AI Cuurator](https://img.shields.io/badge/AI_Curator-compatible-green)](https://github.com/ElGap/ai-curator)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## ✨ Features
 
-- **One-Click Export**: Capture high-quality training examples with a single button click
+- **One-Click Export**: Capture high-quality conversations with a single button click
 - **Smart Metadata**: Auto-detects model info and file attachments
 - **Pre-configured Settings**: Set default category, quality rating, and dataset in the plugin settings
 - **Duplicate Detection**: Automatically skips duplicate conversations
@@ -18,9 +18,9 @@ Export conversation pairs from OpenWebUI to [EdukaAI](https://github.com/ElGap/e
 ## 🚀 Quick Start
 
 ### Prerequisites
-
+- 
+- [AI Curator](https://github.com/ElGap/ai-curator) running locally (default: http://localhost:3333)
 - OpenWebUI >= 0.3.0
-- [EdukaAI](https://github.com/ElGap/edukaai) running locally (default: http://localhost:3030)
 
 ### Installation
 
@@ -32,26 +32,26 @@ Export conversation pairs from OpenWebUI to [EdukaAI](https://github.com/ElGap/e
      https://github.com/ElGap/edukaai-openwebui
      ```
 
-2. **Configure EdukaAI Connection**
-   - Click the gear icon next to the EdukaAI Export function
-   - Set your EdukaAI endpoint:
-     - **Docker + macOS/Windows**: `http://host.docker.internal:3030`
-     - **Docker + Linux**: Use your host IP (e.g., `http://172.17.0.1:3030`)
-     - **Native install**: `http://localhost:3030`
+2. **Configure AI Curator Connection**
+   - Click the gear icon next to the AI Curator Export function
+   - Set your AI Curator endpoint:
+     - **Docker + macOS/Windows**: `http://host.docker.internal:3333`
+     - **Docker + Linux**: Use your host IP (e.g., `http://172.17.0.1:3333`)
+     - **Native install**: `http://localhost:3333`
    - Configure default category, quality rating, and dataset ID
    - Save
 
 3. **Enable the Plugin**
-   - Toggle the EdukaAI Export function to "On"
+   - Toggle the AI Curator Export function to "On"
    - Click on More and make sure Global is also set to "On"
 
 ### Usage
 
 1. Have a conversation in OpenWebUI
-2. When you see a good exchange you want to save, look for the **📚 Export to EdukaAI** button under the assistant's message
+2. When you see a good exchange you want to save, look for the **📚 Export to AI Curator** button under the assistant's message
 3. Click the button - it will immediately export using your pre-configured settings
-4. Get instant feedback: "✅ Exported to EdukaAI!"
-5. Open EdukaAI at `http://localhost:3030` to view and manage your saved samples
+4. Get instant feedback: "✅ Exported to AI Curator!"
+5. Open AI Curator at `http://localhost:3333` to view and manage your saved samples
 
 **Tip**: The export uses your default settings (category, quality, dataset). You can change these defaults in the plugin configuration.
 
@@ -59,18 +59,18 @@ Export conversation pairs from OpenWebUI to [EdukaAI](https://github.com/ElGap/e
 
 Configure via the Valves (settings) in OpenWebUI:
 
-| Setting | Description | Default |
-|---------|-------------|---------|
-| `EDUKAAI_ENDPOINT` | EdukaAI server URL | `http://host.docker.internal:3030` |
-| `EDUKAAI_DATASET_ID` | Target dataset ID (leave empty for default) | `None` |
-| `DEFAULT_CATEGORY` | Default category for exports | `general` |
-| `DEFAULT_QUALITY` | Default quality rating (1-5) | `4` |
-| `AUTO_APPROVE` | Skip review queue in EdukaAI | `false` |
+| Setting | Description | Default                            |
+|---------|-------------|------------------------------------|
+| `EDUKAAI_ENDPOINT` | EdukaAI server URL | `http://host.docker.internal:3333` |
+| `EDUKAAI_DATASET_ID` | Target dataset ID (leave empty for default) | `None`                             |
+| `DEFAULT_CATEGORY` | Default category for exports | `general`                          |
+| `DEFAULT_QUALITY` | Default quality rating (1-5) | `4`                                |
+| `AUTO_APPROVE` | Skip review queue in EdukaAI | `false`                            |
 
 **Important**: The `EDUKAAI_ENDPOINT` must match your setup:
-- **Docker on macOS/Windows**: `http://host.docker.internal:3030` (default, should work)
-- **Docker on Linux**: Use `http://YOUR_HOST_IP:3030` (find IP with `ip addr show docker0`)
-- **Native installation**: `http://localhost:3030`
+- **Docker on macOS/Windows**: `http://host.docker.internal:3333` (default, should work)
+- **Docker on Linux**: Use `http://YOUR_HOST_IP:3333` (find IP with `ip addr show docker0`)
+- **Native installation**: `http://localhost:3333`
 
 ## 🏗️ How It Works
 
@@ -150,15 +150,13 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 🔗 Links
 
-- [EdukaAI Repository](https://github.com/ElGap/edukaai)
-- [EdukaAI Documentation](https://eduka.elgap.ai)
+- [AI Curator Repository](https://github.com/ElGap/ai-curator)
 - [OpenWebUI](https://openwebui.com)
-- [OpenWebUI Functions Documentation](https://docs.openwebui.com/features/extensibility/plugin/)
 
 
 ## 🙏 Acknowledgments
 
-- Built for the [EdukaAI](https://github.com/ElGap/edukaai) project
+- Built for the [AI Curator](https://github.com/ElGap/ai-curator) and EdukaAI project
 - Inspired by the need for simple, privacy-focused LLM training data collection
 - Thanks to the OpenWebUI team for the excellent plugin system
 
